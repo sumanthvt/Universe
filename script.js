@@ -31,6 +31,17 @@ function showSlide(index, restart = false) {
 
 timer = setInterval(() => showSlide(activeIndex + 1), 4200);
 
+gallery.addEventListener('mouseenter', () => clearInterval(timer));
+gallery.addEventListener('mouseleave', () => {
+  clearInterval(timer);
+  timer = setInterval(() => showSlide(activeIndex + 1), 4200);
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'ArrowLeft') showSlide(activeIndex - 1, true);
+  if (event.key === 'ArrowRight') showSlide(activeIndex + 1, true);
+});
+
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) {
     clearInterval(timer);

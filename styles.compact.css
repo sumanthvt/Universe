@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap');
+
+:root {
+  --night: #11151f;
+  --night-soft: #171c28;
+  --cream: #f3efe6;
+  --white: #fffdf8;
+  --ink: #171a22;
+  --muted: #696c73;
+  --coral: #ee7a62;
+  --sage: #b8c5b1;
+  --line: rgba(23, 26, 34, .14);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--white);
+  background: var(--night);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; }
+
+.hero {
+  min-height: 620px;
+  display: grid;
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.025) 25%, transparent 25%) 0 0 / 34px 34px,
+    var(--night);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.hero-inner {
+  width: min(1120px, calc(100% - 48px));
+  min-height: 520px;
+  margin: 38px auto;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 72px;
+  align-items: center;
+}
+
+.hello, .kicker {
+  margin: 0 0 14px;
+  color: #aab0bd;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.identity h1 {
+  max-width: 650px;
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(68px, 8vw, 112px);
+  line-height: .82;
+  letter-spacing: -8px;
+}
+.identity h1 span { color: var(--coral); }
+.role { margin: 22px 0 12px; font-size: 18px; font-weight: 800; }
+.summary { max-width: 520px; margin: 0; color: #b9bec8; font-family: Georgia, serif; font-size: 17px; line-height: 1.55; }
+
+.facts {
+  max-width: 620px;
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255,255,255,.12);
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+.facts div { min-height: 72px; padding: 15px 14px 12px 0; }
+.facts div + div { border-left: 1px solid rgba(255,255,255,.12); padding-left: 18px; }
+.facts span, .facts strong { display: block; }
+.facts span { margin-bottom: 5px; color: #8f96a4; font-size: 9px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; }
+.facts strong { font-size: 14px; }
+
+.portrait-gallery { width: 420px; }
+.portrait-frame {
+  height: 440px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 220px 220px 18px 18px;
+  background: #262c38;
+  box-shadow: 14px 14px 0 rgba(0,0,0,.16);
+}
+.portrait-track { height: 100%; display: flex; transition: transform .75s cubic-bezier(.65, 0, .35, 1); }
+.portrait-track figure { min-width: 100%; height: 100%; margin: 0; }
+.portrait-track img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
+.gallery-status { height: 42px; display: grid; grid-template-columns: 30px 1fr 30px; align-items: center; color: #9299a7; font-size: 10px; font-weight: 800; text-align: center; }
+.gallery-status .line { height: 1px; background: linear-gradient(90deg, var(--coral) 20%, rgba(255,255,255,.12) 20%); }
+
+.profile-body { background: var(--night); }
+.profile-body > .panel, .profile-grid, footer {
+  width: min(1120px, calc(100% - 48px));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.panel {
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid rgba(255,255,255,.05);
+}
+.profile-body .panel { margin-bottom: 18px; }
+
+.introduction { min-height: 220px; padding: 36px 42px; border-radius: 18px; }
+.introduction .kicker, .education-card .kicker, .career-card .kicker, .family-card .kicker { color: #777a81; }
+.two-column { display: grid; grid-template-columns: .7fr 1.3fr; gap: 48px; align-items: start; }
+.two-column h2, .education-card h2, .career-card h2, .family-card h2 { font-family: 'Manrope', sans-serif; letter-spacing: -2px; }
+.two-column h2 { margin: 4px 0 0; font-size: 44px; line-height: 1; }
+.two-column p { margin: 0 0 10px; color: #5d6066; line-height: 1.65; }
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 18px;
+}
+.profile-grid .panel { min-height: 292px; margin-bottom: 0; border-radius: 18px; padding: 30px 34px; }
+.education-card { background: #bdcbb5; }
+.education-card .year { display: inline-block; margin: 12px 0 28px; border: 1px solid rgba(23,26,34,.35); border-radius: 999px; padding: 6px 10px; font-size: 11px; font-weight: 800; }
+.education-card h2 { max-width: 280px; margin: 0 0 10px; font-size: 34px; line-height: 1.05; }
+.education-card p { margin: 0 0 4px; }
+.education-card strong { font-size: 13px; }
+
+.career-card h2 { margin: 8px 0 4px; font-size: 38px; }
+.career-card .company { margin: 0 0 14px; color: var(--coral); font-weight: 800; }
+.career-card > p:not(.kicker):not(.company) { max-width: 610px; color: #686b71; line-height: 1.55; }
+.skills { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+.skills span, .interest-list span { border: 1px solid rgba(23,26,34,.18); border-radius: 999px; padding: 7px 10px; background: #f1eee7; font-size: 11px; font-weight: 700; }
+
+.family-card { min-height: 210px; padding: 30px 34px; border-radius: 18px; }
+.family-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 32px; }
+.family-card h2 { margin: 6px 0 8px; font-size: 34px; }
+.family-card p { max-width: 380px; margin: 0; color: #686b71; line-height: 1.55; }
+.interest-list { display: grid; grid-template-columns: repeat(2, 1fr); align-content: center; gap: 8px; }
+.interest-list span { text-align: center; background: #eef0f3; }
+
+footer { height: 94px; display: flex; align-items: center; justify-content: space-between; }
+footer p { font-family: 'Manrope', sans-serif; font-size: 14px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
+footer button { border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 8px 8px 8px 16px; color: var(--ink); background: var(--white); font-size: 12px; font-weight: 800; cursor: pointer; }
+footer button span { display: inline-grid; width: 30px; height: 30px; margin-left: 8px; place-items: center; border-radius: 50%; background: var(--coral); }
+.toast { position: fixed; right: 20px; bottom: 20px; z-index: 20; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 10px 14px; background: var(--night-soft); color: white; box-shadow: 0 8px 30px rgba(0,0,0,.25); font-size: 12px; font-weight: 800; transform: translateY(80px); transition: .25s ease; }
+.toast.show { transform: translateY(0); }
+
+@media (max-width: 900px) {
+  .hero { min-height: auto; }
+  .hero-inner { width: calc(100% - 32px); min-height: 0; grid-template-columns: 1fr 310px; gap: 24px; margin: 24px auto; }
+  .identity h1 { font-size: 64px; letter-spacing: -5px; }
+  .portrait-gallery { width: 310px; }
+  .portrait-frame { height: 390px; }
+  .profile-body > .panel, .profile-grid, footer { width: calc(100% - 32px); }
+  .profile-grid { grid-template-columns: 320px 1fr; }
+}
+
+@media (max-width: 680px) {
+  .hero-inner { width: calc(100% - 24px); margin: 18px auto 20px; grid-template-columns: 1fr; gap: 22px; }
+  .identity { padding: 12px 4px 0; }
+  .identity h1 { max-width: 340px; font-size: 58px; line-height: .86; letter-spacing: -5px; }
+  .role { margin-top: 18px; font-size: 15px; }
+  .summary { max-width: 330px; font-size: 15px; }
+  .facts { margin-top: 22px; }
+  .facts div { min-height: 64px; }
+  .facts div + div { padding-left: 10px; }
+  .facts strong { font-size: 12px; }
+  .portrait-gallery { width: 100%; }
+  .portrait-frame { width: 78%; height: 380px; margin: 0 auto; border-radius: 180px 180px 14px 14px; }
+  .gallery-status { width: 78%; margin: 0 auto; }
+
+  .profile-body > .panel, .profile-grid, footer { width: calc(100% - 24px); }
+  .introduction { min-height: 0; padding: 26px 22px; }
+  .two-column { grid-template-columns: 1fr; gap: 14px; }
+  .two-column h2 { font-size: 36px; }
+  .two-column p { font-size: 15px; }
+  .profile-grid { grid-template-columns: 1fr; gap: 12px; }
+  .profile-grid .panel { min-height: 0; padding: 24px 22px; }
+  .education-card h2 { font-size: 30px; }
+  .education-card .year { margin: 8px 0 18px; }
+  .career-card h2 { font-size: 32px; }
+  .family-card { padding: 24px 22px; }
+  .family-grid { grid-template-columns: 1fr; gap: 18px; }
+  .family-card h2 { font-size: 30px; }
+  footer { height: 82px; }
+}
+
+@media (max-width: 420px) {
+  .identity h1 { font-size: 52px; }
+  .portrait-frame { width: 86%; height: 350px; }
+  .gallery-status { width: 86%; }
+  .facts span { font-size: 8px; }
+  .facts strong { font-size: 11px; }
+}

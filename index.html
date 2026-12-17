@@ -3,110 +3,102 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f5f0e8">
-  <meta name="description" content="Profile of Sumanth V T — Systems Engineer based in Bengaluru.">
+  <meta name="theme-color" content="#11151f">
+  <meta name="description" content="Personal profile of Sumanth V T.">
   <title>Sumanth V T — Profile</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.compact.css">
 </head>
 <body>
-  <header class="hero" id="top">
-    <nav class="topnav" aria-label="Page sections">
-      <a class="brand" href="#top">SVT<span>.</span></a>
-      <a class="connect" href="#profile">View profile <b>↓</b></a>
-    </nav>
+  <main>
+    <section class="hero" aria-labelledby="profile-name">
+      <div class="hero-inner">
+        <div class="identity">
+          <p class="hello">A PERSONAL PROFILE</p>
+          <h1 id="profile-name">Sumanth <span>V T</span></h1>
+          <p class="role">Systems Engineer · Bengaluru</p>
 
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <p class="hello">HELLO, I'M</p>
-        <h1>Sumanth<br><em>V T.</em></h1>
-        <p class="role">Systems Engineer · Bengaluru</p>
-        <p class="summary">A calm mind, curious heart and a passion for building systems that simply work.</p>
-      </div>
+          <p class="summary">A calm, curious person who enjoys technology, travelling, sports and meaningful conversations.</p>
 
-      <div class="gallery" aria-label="Photo gallery">
-        <div class="gallery-frame">
-          <div class="gallery-track" id="galleryTrack">
-            <figure><img src="assets/gallery/photo-01.jpg" alt="Sumanth portrait"></figure>
-            <figure><img src="assets/gallery/photo-02.jpg" alt="Sumanth portrait outdoors"></figure>
-            <figure><img src="assets/gallery/photo-03.jpg" alt="Sumanth profile photo"></figure>
-            <figure><img src="assets/gallery/photo-04.jpg" alt="Sumanth outdoors"></figure>
-            <figure><img src="assets/gallery/photo-05.jpg" alt="Sumanth portrait in blue shirt"></figure>
-            <figure><img src="assets/gallery/photo-06.jpg" alt="Sumanth profile photo"></figure>
-            <figure><img src="assets/gallery/photo-07.jpg" alt="Sumanth at a temple"></figure>
-            <figure><img src="assets/gallery/photo-08.jpg" alt="Sumanth casual portrait"></figure>
-            <figure><img src="assets/gallery/photo-09.jpg" alt="Sumanth outdoor portrait"></figure>
-            <figure><img src="assets/gallery/photo-10.jpg" alt="Sumanth portrait"></figure>
+          <div class="facts" aria-label="Profile highlights">
+            <div><span>Education</span><strong>B.E. · RVCE</strong></div>
+            <div><span>Based in</span><strong>Bengaluru</strong></div>
+            <div><span>Experience</span><strong>DevOps</strong></div>
           </div>
         </div>
-        <div class="gallery-control">
-          <span id="currentSlide">01</span>
-          <div class="dots" id="dots" aria-label="Choose a photo"></div>
-          <span id="totalSlides">10</span>
-        </div>
-      </div>
-    </div>
-  </header>
 
-  <main id="profile">
-    <section class="intro-section section">
-      <p class="section-kicker">A LITTLE ABOUT ME</p>
-      <div class="intro-grid">
-        <h2>Engineer by profession.<br><em>Explorer</em> at heart.</h2>
-        <div class="intro-text">
-          <p>I am a Systems Engineer from Bengaluru who enjoys building reliable technology, solving practical problems and learning something new every day.</p>
-          <p>Friends know me as calm, approachable and grounded. I value honest conversations, family, and a life filled with meaningful experiences.</p>
+        <div class="portrait-gallery" aria-label="Photo gallery">
+          <div class="portrait-frame">
+            <div class="portrait-track" id="galleryTrack">
+              <figure><img src="assets/gallery/photo-01.jpg" alt="Sumanth portrait"></figure>
+              <figure><img src="assets/gallery/photo-02.jpg" alt="Sumanth portrait outdoors"></figure>
+              <figure><img src="assets/gallery/photo-03.jpg" alt="Sumanth profile portrait"></figure>
+              <figure><img src="assets/gallery/photo-04.jpg" alt="Sumanth portrait outdoors"></figure>
+              <figure><img src="assets/gallery/photo-05.jpg" alt="Sumanth portrait in blue shirt"></figure>
+              <figure><img src="assets/gallery/photo-06.jpg" alt="Sumanth profile portrait"></figure>
+              <figure><img src="assets/gallery/photo-07.jpg" alt="Sumanth at a temple"></figure>
+              <figure><img src="assets/gallery/photo-08.jpg" alt="Sumanth casual portrait"></figure>
+              <figure><img src="assets/gallery/photo-09.jpg" alt="Sumanth outdoor portrait"></figure>
+              <figure><img src="assets/gallery/photo-10.jpg" alt="Sumanth portrait"></figure>
+            </div>
+          </div>
+          <div class="gallery-status"><span id="currentSlide">01</span><span class="line"></span><span>10</span></div>
         </div>
       </div>
     </section>
 
-    <section class="career section">
-      <div class="section-heading">
-        <p class="section-kicker">PROFESSIONAL JOURNEY</p>
-        <h2>Where I've worked</h2>
-      </div>
-
-      <article class="career-card">
-        <div class="career-year"><span>2021</span><i>—</i><span>2025</span></div>
-        <div class="career-main">
-          <p class="company">TATA CONSULTANCY SERVICES</p>
-          <h3>Systems Engineer</h3>
-          <p>Worked as a DevOps Engineer on automation, CI/CD pipelines, infrastructure management and reliable cloud operations.</p>
-        </div>
-        <div class="career-skills">
-          <span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>CI / CD</span>
+    <section class="profile-body">
+      <article class="panel introduction">
+        <p class="kicker">01 · INTRODUCTION</p>
+        <div class="two-column">
+          <h2>A little about me</h2>
+          <div>
+            <p>I am an engineer with a grounded approach to life. I enjoy solving practical problems, working with good people and continuing to learn at every stage of life.</p>
+            <p>Outside work, I enjoy travelling, watching movies and series, cricket, badminton and spending time with family and friends.</p>
+          </div>
         </div>
       </article>
-    </section>
 
-    <section class="details section">
-      <div class="detail-card education">
-        <p class="section-kicker">EDUCATION</p>
-        <span class="detail-number">01</span>
-        <h2>Bachelor of Engineering</h2>
-        <p>R. V. College of Engineering</p>
-        <small>Bengaluru · 2018—2021</small>
+      <div class="profile-grid">
+        <article class="panel education-card">
+          <p class="kicker">02 · EDUCATION</p>
+          <span class="year">2018 — 2021</span>
+          <h2>Bachelor of Engineering</h2>
+          <p>R. V. College of Engineering</p>
+          <strong>Bengaluru</strong>
+        </article>
+
+        <article class="panel career-card">
+          <p class="kicker">03 · PROFESSIONAL JOURNEY</p>
+          <h2>Systems Engineer</h2>
+          <p class="company">Tata Consultancy Services</p>
+          <p>DevOps engineer focused on automation, cloud infrastructure and reliable software delivery.</p>
+          <div class="skills">
+            <span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>CI/CD</span><span>Linux</span>
+          </div>
+        </article>
       </div>
 
-      <div class="detail-card life">
-        <p class="section-kicker">PERSONAL SIDE</p>
-        <span class="detail-number">02</span>
-        <h2>What keeps me curious</h2>
-        <ul>
-          <li><span>01</span> Travelling</li>
-          <li><span>02</span> Movies & series</li>
-          <li><span>03</span> Cricket</li>
-          <li><span>04</span> Badminton</li>
-        </ul>
-      </div>
+      <article class="panel family-card">
+        <p class="kicker">04 · FAMILY & PERSONAL</p>
+        <div class="family-grid">
+          <div>
+            <h2>Family values</h2>
+            <p>A close-knit family rooted in care, respect and mutual support.</p>
+          </div>
+          <div class="interest-list">
+            <span>Travelling</span><span>Movies & series</span><span>Cricket</span><span>Badminton</span>
+          </div>
+        </div>
+      </article>
+
+      <footer>
+        <p>Sumanth V T</p>
+        <button id="copyProfile" type="button">Share profile <span>↗</span></button>
+      </footer>
     </section>
   </main>
 
-  <footer>
-    <p>SUMANTH V T</p>
-    <button id="copyProfile" type="button">Share this profile <span>↗</span></button>
-  </footer>
-
   <div class="toast" role="status" aria-live="polite">Profile link copied</div>
-  <script src="script.js"></script>
+  <script src="script.compact.js"></script>
 </body>
 </html>

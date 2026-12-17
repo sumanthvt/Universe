@@ -4,17 +4,11 @@ const galleryImages = [
   'assets/gallery/photo-03.jpg',
   'assets/gallery/photo-02.jpg',
   'assets/gallery/photo-04.jpg',
-  'assets/gallery/photo-06.jpg'
+  'assets/gallery/photo-06.jpg',
+  'assets/gallery/photo-07.jpg'
 ];
 
 const photoGrid = document.querySelector('#photoGrid');
-const viewAll = document.querySelector('#viewAll');
-
-viewAll.addEventListener('click', () => {
-  const isExpanded = photoGrid.classList.toggle('show-all');
-  viewAll.setAttribute('aria-expanded', String(isExpanded));
-  viewAll.firstChild.textContent = isExpanded ? 'Show fewer photos ' : 'View all photos ';
-});
 
 const lightbox = document.querySelector('#lightbox');
 const lightboxImage = document.querySelector('#lightboxImage');

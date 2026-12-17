@@ -190,7 +190,7 @@ button { color: inherit; font: inherit; }
 .photo-card:nth-child(1) img { object-position: center 36%; }
 .photo-card:nth-child(2) img { object-position: center 42%; }
 .photo-card:nth-child(3) img { object-position: center 34%; }
-.extra-photo { display: none; }
+.extra-photo { display: block; }
 .photo-grid.show-all .extra-photo { display: block; }
 
 footer { height: 96px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); }

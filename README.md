@@ -1,24 +1,28 @@
-# Sumanth V T — Interactive Profile Showcase
+# Sumanth V T — Personal Matrimonial Profile
 
-A polished, mobile-friendly single-page matrimonial profile showcase with an automatic photo carousel and concise profile information.
+A premium, mobile-friendly matrimonial profile website with a prominent portrait, personal details, education, profession, family background and an elegant photo gallery.
 
-## Preview locally
+## Features
 
-Open `index.html` directly or run:
+- Professional profile photograph at the top
+- Warm, minimal matrimonial presentation
+- Initially shows three gallery photographs
+- View-all gallery expansion
+- Responsive photo lightbox with next and previous controls
+- 3-column desktop gallery and 2-column mobile gallery
+- Consistent 4:5 image proportions
+- Responsive desktop, tablet and mobile layouts
+- Share-profile button
+
+## Preview
+
+Open `index.html`, or run:
 
 ```powershell
 py -m http.server 8000
 ```
 
 Visit `http://localhost:8000`.
-
-## Features
-
-- Automatically advancing photo carousel
-- Manual photo dots and mobile swipe support
-- One-page profile with professional and educational details
-- Copy-link sharing button
-- Responsive desktop and mobile layout
 
 ## Recommended hosting: GitHub Pages
 

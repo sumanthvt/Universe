@@ -102,7 +102,12 @@ button { color: inherit; font: inherit; }
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 28px;
 }
-.about-section { display: grid; grid-template-columns: 110px 1fr; }
+.about-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 260px;
+}
+.about-section > div { max-width: 100%; }
 .about-section h2, .two-column h2, .family-section h2, .gallery-section h2 {
   margin: 0;
   font-family: 'Cormorant Garamond', Georgia, serif;
@@ -110,7 +115,7 @@ button { color: inherit; font: inherit; }
   line-height: 1;
 }
 .about-copy {
-  max-width: 820px;
+  max-width: 100%;
   margin: 24px 0 0;
   color: #5d6058;
   font-size: 16px;
@@ -129,10 +134,21 @@ button { color: inherit; font: inherit; }
 .career-list dt, .family-list dt { color: var(--muted); font-size: 13px; }
 .career-list dd, .family-list dd { margin: 0; font-weight: 600; }
 
-.family-section { display: grid; grid-template-columns: 110px 1fr; }
+.family-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 340px;
+  width: 100%;
+}
+.family-section > div { width: 100%; }
 .family-section h2 { margin-bottom: 18px; }
-.family-list { max-width: 820px; }
-.family-list div { grid-template-columns: 130px 1fr; }
+.family-list { max-width: none; }
+.family-list div {
+  grid-template-columns: 180px 1fr;
+  min-height: 68px;
+  align-items: center;
+}
+.family-list dd { font-size: 16px; }
 
 .gallery-section { padding: 52px 0 42px; }
 .gallery-heading { display: flex; align-items: flex-end; justify-content: space-between; }
@@ -164,9 +180,16 @@ button { color: inherit; font: inherit; }
   background: #dfdacd;
   cursor: zoom-in;
 }
-.photo-card img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 30%; }
-.photo-card:nth-child(2) img { object-position: center 22%; }
-.photo-card:nth-child(3) img { object-position: center 20%; }
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 22%;
+}
+.photo-card:nth-child(1) img { object-position: center 36%; }
+.photo-card:nth-child(2) img { object-position: center 42%; }
+.photo-card:nth-child(3) img { object-position: center 34%; }
 .extra-photo { display: none; }
 .photo-grid.show-all .extra-photo { display: block; }
 

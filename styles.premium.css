@@ -272,3 +272,19 @@ footer button span { display: inline-grid; width: 30px; height: 30px; margin-lef
   .quick-details dd { font-size: 12px; }
   .about-section h2, .two-column h2, .family-section h2, .gallery-section h2 { font-size: 34px; }
 }
+
+@media (max-width: 680px) {
+  .section { position: relative; }
+  .section-number { top: 26px; right: 4px; }
+  .about-section { display: block; padding: 48px 0 38px; }
+  .about-section .eyebrow { margin-top: 0; }
+  .about-section h2 { max-width: calc(100% - 48px); font-size: 40px; }
+  .about-copy { max-width: 100%; margin-top: 18px; font-size: 15px; line-height: 1.7; }
+  .two-column article { padding-right: 44px; }
+  .two-column article + article { padding-right: 44px; }
+  .career-list, .family-list { width: 100%; }
+  .career-list dd, .family-list dd { line-height: 1.45; }
+  .family-section { display: block; padding: 48px 0 38px; }
+  .family-section > div { max-width: 100%; }
+  .family-list div { grid-template-columns: 82px 1fr; }
+}

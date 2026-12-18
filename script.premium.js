@@ -5,7 +5,9 @@ const galleryImages = [
   'assets/gallery/photo-02.jpg',
   'assets/gallery/photo-04.jpg',
   'assets/gallery/photo-06.jpg',
-  'assets/gallery/photo-07.jpg'
+  'assets/gallery/photo-07.jpg',
+  'assets/gallery/photo-08.jpg',
+  'assets/gallery/photo-09.jpg'
 ];
 
 const photoGrid = document.querySelector('#photoGrid');

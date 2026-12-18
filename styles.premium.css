@@ -85,6 +85,7 @@ button { color: inherit; font: inherit; }
 .quick-details div:nth-child(n+3) { border-top: 1px solid var(--line); }
 .quick-details dt { margin-bottom: 6px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
 .quick-details dd { margin: 0; font-size: 15px; font-weight: 600; }
+.quick-details [lang="kn"] { display: inline-block; white-space: nowrap; }
 
 .content-wrap { max-width: 1120px; margin: 0 auto; }
 .section {
@@ -190,6 +191,8 @@ button { color: inherit; font: inherit; }
 .photo-card:nth-child(1) img { object-position: center 36%; }
 .photo-card:nth-child(2) img { object-position: center 42%; }
 .photo-card:nth-child(3) img { object-position: center 34%; }
+.photo-card:nth-child(8) img { object-position: center 36%; }
+.photo-card:nth-child(9) img { object-position: center 100%; }
 .extra-photo { display: block; }
 .photo-grid.show-all .extra-photo { display: block; }
 
